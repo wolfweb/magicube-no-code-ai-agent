@@ -12,7 +12,7 @@
 
 ![Magicube agent demo — approve a task, query data, read charts, all in one conversation](docs/media/agent-flow-highlight.gif)
 
-<sub>Full 3-minute demo (build → execute → display → analyze): <a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/latest">Release v1.1.1</a></sub>
+<sub>Full 3-minute demo (build → execute → display → analyze): <a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/tag/v1.1.2">Release v1.1.2</a></sub>
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -49,7 +49,7 @@ One codebase, three editions. Each edition fully contains the one below it — t
 | AI Agent workbench — build apps by conversation, query data with charts, run flows | ✓ | ✓ | ✓ |
 | Dashboards · media center · file storage | ✓ | ✓ | ✓ |
 | Users & role permissions · in-site notifications · email · i18n | ✓ | ✓ | ✓ |
-| Scheduling — in-process background tasks (single node) | ✓ | — | — |
+| Scheduling — in-process background tasks (single node) | ✓ | ✓ | ✓ |
 | Full-text search (ElasticSearch) | — | ✓ | ✓ |
 | Analytics & metrics, incl. prediction closed loop | — | ✓ | ✓ |
 | Document knowledge base with RAG Q&A | — | ✓ | ✓ |
@@ -62,6 +62,12 @@ One codebase, three editions. Each edition fully contains the one below it — t
 | Web crawler service | — | — | ✓ |
 | Distributed messaging (Kafka / RabbitMQ / MQTT / Redis) | — | — | ✓ |
 | Multi-node clustering — DB-centered registry, config sync, gRPC wake-up | — | — | ✓ |
+
+### Modules included
+
+- **Basic (20)**: Setup, Users, Roles, Site, Themes, Storages, Caching, CORS, Settings, Open API Docs, Localization, Auto-route, AI Agent, Dashboard, Forms, Workflow, Media Center, Notifications, Email, in-process scheduling
+- **Professional (+13)**: full-text search (Elasticsearch), Quartz persistent scheduling, GraphQL, knowledge base with RAG, OpenId / SSO, payment center, analytics & metrics, content version history, WeChat / Alipay integration, database migration, event bridge
+- **Enterprise (+4)**: AI model training, web crawler, distributed messaging (Kafka / RabbitMQ / MQTT / Redis), multi-node clustering
 
 **Availability**: Releases ships **Basic** today. Professional and Enterprise packages are available on request — email [wolfweb@outlook.com](mailto:wolfweb@outlook.com), or WeChat (QR below). Live portal: [magicube.runasp.net](http://magicube.runasp.net/)
 
@@ -77,7 +83,7 @@ One codebase, three editions. Each edition fully contains the one below it — t
 - **AI agent in the loop**: Q&A over data and knowledge bases, early warning & auto-handling, and skills that evolve as the agent learns from your corrections
 - **Prediction closed loop (Professional)**: stockout / churn / anomaly detection → auto-started workflows → outcomes fed back to the model
 - **Distributed clustering** (Enterprise): DB-centered node registry, automatic site config sync, gRPC instant wake-up — multiple nodes share one site configuration
-- **Modular by design**: every business module is an independent DLL; editions differ only by which modules are installed; SDK/module/UI three-layer decoupling lets developers extend it in a low-code style
+- **Modular by design**: every business module is an independent DLL; editions differ only by which modules are installed; SDK/module/UI three-layer decoupling lets developers extend it in a no-code style
 
 ## Tech stack
 
