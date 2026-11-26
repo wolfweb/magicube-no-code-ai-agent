@@ -12,7 +12,7 @@
 
 ![Magicube Agent 演示——批准待办、问数出表、图表结论，全程同一会话](docs/media/agent-flow-highlight.gif)
 
-<sub>完整 3 分钟成片（搭建 → 执行 → 展示 → 分析）：<a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/latest">Release v1.1.1</a></sub>
+<sub>完整 3 分钟成片（搭建 → 执行 → 展示 → 分析）：<a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/tag/v1.1.2">Release v1.1.2</a></sub>
 
 [English](README.md) · **简体中文**
 
@@ -49,7 +49,7 @@ Magicube 把「提需求 → 等排期 → 上线」压缩成一次对话。说�
 | AI Agent 工作台——对话建应用、问数出图、跑流程 | ✓ | ✓ | ✓ |
 | 数据仪表盘 · 媒体中心 · 文件存储 | ✓ | ✓ | ✓ |
 | 用户与角色权限 · 站内通知 · 邮件 · 多语言 | ✓ | ✓ | ✓ |
-| 定时任务——进程内后台任务（单节点） | ✓ | — | — |
+| 定时任务——进程内后台任务（单节点） | ✓ | ✓ | ✓ |
 | 全文检索（ElasticSearch） | — | ✓ | ✓ |
 | 统计分析 & 指标，含预测闭环 | — | ✓ | ✓ |
 | 文档知识库 RAG 问答 | — | ✓ | ✓ |
@@ -62,6 +62,12 @@ Magicube 把「提需求 → 等排期 → 上线」压缩成一次对话。说�
 | 爬虫服务 | — | — | ✓ |
 | 分布式消息总线（Kafka / RabbitMQ / MQTT / Redis） | — | — | ✓ |
 | 多节点集群——DB 中心注册、配置同步、gRPC 即时唤醒 | — | — | ✓ |
+
+### 包含模块
+
+- **基础版（20）**：安装向导、用户、角色、站点、主题、存储、缓存、CORS、系统设置、开放 API 文档、多语言、自动路由、AI Agent、仪表盘、表单、工作流、媒体中心、通知、邮件、进程内定时任务
+- **专业版（+13）**：全文检索（Elasticsearch）、Quartz 持久化调度、GraphQL、知识库 RAG、OpenId / SSO、支付中心、统计分析、内容版本历史、微信 / 支付宝集成、数据库迁移、事件桥接
+- **企业版（+4）**：AI 模型训练、爬虫、分布式消息总线（Kafka / RabbitMQ / MQTT / Redis）、多节点集群
 
 **获取方式**：Releases 当前提供**基础版**下载；专业版 / 企业版按需提供——邮箱 [wolfweb@outlook.com](mailto:wolfweb@outlook.com)，或微信（下方二维码）。在线门户：[magicube.runasp.net](http://magicube.runasp.net/)
 
@@ -77,7 +83,7 @@ Magicube 把「提需求 → 等排期 → 上线」压缩成一次对话。说�
 - **AI Agent 参与运行**：问数出图、知识库问答、业务预警与自动处理、AI 技能自演化（你的纠正会写回它的能力手册）
 - **预测闭环**（专业版）：断货/流失/异常检测 → 自动发起流程 → 结论回流反哺模型
 - **分布式集群**（企业版）：DB 中心节点注册 + 配置自动同步 + gRPC 即时唤醒，多节点共享一套站点配置
-- **模块化架构**：每个业务模块独立 DLL，版本由所装模块决定；SDK/模块/UI 三层解耦，开发者可按低代码方式继续扩展
+- **模块化架构**：每个业务模块独立 DLL，版本由所装模块决定；SDK/模块/UI 三层解耦，开发者可按零代码方式继续扩展
 
 ## 技术栈
 
