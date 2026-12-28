@@ -13,7 +13,7 @@
 
 ![Magicube Agent 演示——批准待办、查数据看图表，全程同一会话](docs/media/agent-flow-highlight.gif)
 
-<sub>完整 3 分钟成片（搭建 → 执行 → 展示 → 分析）：<a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/tag/v1.2.0">Release v1.2.0</a></sub>
+<sub>完整 3 分钟成片（搭建 → 执行 → 展示 → 分析）：<a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/tag/v1.3.0">Release v1.3.0</a></sub>
 
 [English](README.md) · **简体中文**
 
@@ -84,6 +84,7 @@ Magicube 把「提需求 → 等排期 → 上线」压缩成一次对话。说�
 | 表单引擎 & 可视化工作流设计器（零代码） | ✓ | ✓ | ✓ |
 | AI Agent 工作台——对话建应用、查数据出图表、跑流程 | ✓ | ✓ | ✓ |
 | 数据仪表盘 · 媒体中心 · 文件存储 | ✓ | ✓ | ✓ |
+| 动态页——自定义网页零代码发布（草稿/回滚，沙箱运行，数据权限隔离） | ✓ | ✓ | ✓ |
 | 用户与角色权限 · 站内通知 · 邮件 · 多语言 | ✓ | ✓ | ✓ |
 | 定时任务——进程内后台任务（单节点） | ✓ | ✓ | ✓ |
 | 全文检索（ElasticSearch） | — | ✓ | ✓ |
@@ -92,6 +93,7 @@ Magicube 把「提需求 → 等排期 → 上线」压缩成一次对话。说�
 | 文档知识库 RAG 问答 | — | ✓ | ✓ |
 | SSO / OpenID Connect · 支付中心 | — | ✓ | ✓ |
 | 微信 / 支付宝集成 | — | ✓ | ✓ |
+| 第三方社交登录（Google / GitHub / X 等） | — | ✓ | ✓ |
 | 内容版本历史（页 / 表单 / 工作流定义） | — | ✓ | ✓ |
 | 持久化调度（Quartz，多实例） | — | ✓ | ✓ |
 | 数据库迁移工具 · 事件桥接 | — | ✓ | ✓ |
@@ -110,8 +112,8 @@ Magicube 把「提需求 → 等排期 → 上线」压缩成一次对话。说�
 
 ### 包含模块
 
-- **基础版（21）**：安装向导、用户、角色、站点、主题、存储、缓存、CORS、系统设置、开放 API 文档、多语言、自动路由、AI Agent、MCP Server、仪表盘、表单、工作流、媒体中心、通知、邮件、进程内定时任务
-- **专业版（+15）**：全文检索（Elasticsearch）、任务调度管理（Schedule）、Quartz 持久化调度、GraphQL、知识库 RAG、OpenId / SSO、支付中心、统计分析、内容版本历史、微信集成、支付宝集成、数据库迁移、AI 工作流节点、事件桥接、外部系统连接器
+- **基础版（22）**：安装向导、用户、角色、站点、主题、存储、缓存、CORS、系统设置、开放 API 文档、多语言、自动路由、AI Agent、MCP Server、仪表盘、表单、工作流、媒体中心、通知、邮件、进程内定时任务、动态页
+- **专业版（+16）**：全文检索（Elasticsearch）、任务调度管理（Schedule）、Quartz 持久化调度、GraphQL、知识库 RAG、OpenId / SSO、支付中心、统计分析、内容版本历史、微信集成、支付宝集成、第三方社交登录、数据库迁移、AI 工作流节点、事件桥接、外部系统连接器
 - **企业版（+4）**：AI 模型训练、爬虫、分布式消息总线（Kafka / RabbitMQ / MQTT / Redis）、多节点集群
 
 ### 获取专业版 / 企业版

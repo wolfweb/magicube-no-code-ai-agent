@@ -13,7 +13,7 @@
 
 ![Magicube agent demo — approve a task, query data, read charts, all in one conversation](docs/media/agent-flow-highlight.gif)
 
-<sub>Full 3-minute demo (build → execute → display → analyze): <a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/tag/v1.2.0">Release v1.2.0</a></sub>
+<sub>Full 3-minute demo (build → execute → display → analyze): <a href="https://github.com/wolfweb/magicube-no-code-ai-agent/releases/tag/v1.3.0">Release v1.3.0</a></sub>
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -84,6 +84,7 @@ One codebase, three editions. Each edition fully contains the one below it — t
 | Forms engine & visual workflow designer (no-code) | ✓ | ✓ | ✓ |
 | AI Agent workbench — build apps by conversation, query data with charts, run flows | ✓ | ✓ | ✓ |
 | Dashboards · media center · file storage | ✓ | ✓ | ✓ |
+| Dynamic pages — custom web pages with draft / publish / rollback, sandboxed and data-scoped | ✓ | ✓ | ✓ |
 | Users & role permissions · in-site notifications · email · i18n | ✓ | ✓ | ✓ |
 | Scheduling — in-process background tasks (single node) | ✓ | ✓ | ✓ |
 | Full-text search (ElasticSearch) | — | ✓ | ✓ |
@@ -92,6 +93,7 @@ One codebase, three editions. Each edition fully contains the one below it — t
 | Document knowledge base with RAG Q&A | — | ✓ | ✓ |
 | SSO / OpenID Connect · payment center | — | ✓ | ✓ |
 | WeChat / Alipay integration | — | ✓ | ✓ |
+| Third-party social login (Google / GitHub / X …) | — | ✓ | ✓ |
 | Content version history (pages / forms / workflows) | — | ✓ | ✓ |
 | Persistent scheduling (Quartz, multi-instance) | — | ✓ | ✓ |
 | Database migration tooling · event bridge | — | ✓ | ✓ |
@@ -110,8 +112,8 @@ One codebase, three editions. Each edition fully contains the one below it — t
 
 ### Modules included
 
-- **Basic (21)**: Setup, Users, Roles, Site, Themes, Storages, Caching, CORS, Settings, Open API Docs, Localization, Auto-route, AI Agent, MCP server, Dashboard, Forms, Workflow, Media Center, Notifications, Email, in-process scheduling
-- **Professional (+15)**: full-text search (Elasticsearch), task scheduling management (Schedule), persistent scheduling (Quartz), GraphQL, knowledge base with RAG, OpenId / SSO, payment center, analytics & metrics, content version history, WeChat integration, Alipay integration, database migration, AI workflow nodes, event bridge, external system connectors
+- **Basic (22)**: Setup, Users, Roles, Site, Themes, Storages, Caching, CORS, Settings, Open API Docs, Localization, Auto-route, AI Agent, MCP server, Dashboard, Forms, Workflow, Media Center, Notifications, Email, in-process scheduling, dynamic pages
+- **Professional (+16)**: full-text search (Elasticsearch), task scheduling management (Schedule), persistent scheduling (Quartz), GraphQL, knowledge base with RAG, OpenId / SSO, payment center, analytics & metrics, content version history, WeChat integration, Alipay integration, third-party social login, database migration, AI workflow nodes, event bridge, external system connectors
 - **Enterprise (+4)**: AI model training, web crawler, distributed messaging (Kafka / RabbitMQ / MQTT / Redis), multi-node clustering
 
 ### Getting Professional or Enterprise
